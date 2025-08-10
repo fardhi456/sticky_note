@@ -1,7 +1,7 @@
 {
   "builds": [
     {
-      "src": "stickynote/stickynote/wsgi.py",
+      "src": "stickynote/stickynote/asgi.py",
       "use": "@vercel/python",
       "config": {
         "maxLambdaSize": "15mb",
@@ -12,7 +12,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "stickynote/stickynote/wsgi.py"
+      "dest": "stickynote/stickynote/asgi.py"
     }
   ]
 }
